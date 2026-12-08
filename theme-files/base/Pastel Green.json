@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Ciaccona - Verdance"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/i.ibb.co\/fGHGQ1wJ\/129811580-p0-resize.png",
+        "overlay_alpha": 55
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -458686551,
+        "blocked_bg": 1068040105,
+        "mention_highlight": 1487470505,
+        "active_channel": -894894167,
+        "background": 866713513,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2125004713,
+        "brand_new_260": -3735610,
+        "brand_new_360": -5701719,
+        "brand_new_500": -5701719,
+        "brand_new_560": -5701719,
+        "link": -3735610,
+        "link_500": -3735610,
+        "primary_dark_100": -5701719,
+        "primary_dark_330": -892928058,
+        "primary_dark_300": -475463767,
+        "primary_dark_400": -1,
+        "primary_dark_600": 11075497,
+        "primary_dark_630": 11075497,
+        "primary_dark_660": 1252589481,
+        "primary_dark_700": 4549702,
+        "primary_dark_200": -1,
+        "primary_dark_800": 413728681,
+        "black_alpha_10": 0,
+        "primary_300": -5701719,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1750532183,
+        "white_500": -894894167,
+        "abc_tint_switch_track": 849936297,
+        "transparent": 0,
+        "status_grey_200": -894894167,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 2108227497
+    },
+    "drawable_tints": {},
+    "icons": {}
+}

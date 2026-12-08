@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Chisa - Honami City"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/raw.githubusercontent.com\/LlanderSei\/Aliucord-Themes\/refs\/heads\/master\/images\/Chisa\/chisa_by_box_bagsang.jpg",
+        "overlay_alpha": 50
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -460380120,
+        "blocked_bg": 1049569320,
+        "mention_highlight": 1485776936,
+        "active_channel": -879810520,
+        "background": 831465512,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2123311144,
+        "brand_new_260": -1204321,
+        "brand_new_360": -7395288,
+        "brand_new_500": -7395288,
+        "brand_new_560": -7395288,
+        "link": -1204321,
+        "link_500": -1204321,
+        "primary_dark_100": -7395288,
+        "primary_dark_330": -890396769,
+        "primary_dark_300": -454189153,
+        "primary_dark_400": -1,
+        "primary_dark_600": 9381928,
+        "primary_dark_630": 9381928,
+        "primary_dark_660": 1267673128,
+        "primary_dark_700": 9381928,
+        "primary_dark_200": -1,
+        "primary_dark_800": 412035112,
+        "black_alpha_10": 0,
+        "primary_300": -3577495,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1752225752,
+        "white_500": -896587736,
+        "abc_tint_switch_track": 848242728,
+        "transparent": 0,
+        "status_grey_200": -863033304,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 2106533928
+    },
+    "drawable_tints": {},
+    "icons": {}
+}

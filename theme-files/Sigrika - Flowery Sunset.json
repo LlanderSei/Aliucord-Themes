@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Sigrika - Flowery Sunset"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/i.ibb.co\/WpdvBhk3\/148404916-p0.png",
+        "overlay_alpha": 55
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -469774996,
+        "blocked_bg": 1073728876,
+        "mention_highlight": 1476382060,
+        "active_channel": -889205396,
+        "background": 855625068,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2147470700,
+        "brand_new_260": -7252,
+        "brand_new_360": -12948,
+        "brand_new_500": -12948,
+        "brand_new_560": -12948,
+        "link": -7252,
+        "link_500": -7252,
+        "primary_dark_100": -12948,
+        "primary_dark_330": -872422484,
+        "primary_dark_300": -452997780,
+        "primary_dark_400": -1,
+        "primary_dark_600": 16764268,
+        "primary_dark_630": 16764268,
+        "primary_dark_660": 1258278252,
+        "primary_dark_700": 9467199,
+        "primary_dark_200": -1,
+        "primary_dark_800": 436194668,
+        "black_alpha_10": 0,
+        "primary_300": -12948,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1711288980,
+        "white_500": -872428180,
+        "abc_tint_switch_track": 855625068,
+        "transparent": 0,
+        "status_grey_200": -889205396,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 2130693484
+    },
+    "drawable_tints": {},
+    "icons": {}
+}

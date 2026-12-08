@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Lily - Graceful"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/i.ibb.co\/HDmCFQMf\/lily-by-seorang.png",
+        "overlay_alpha": 70
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -439113473,
+        "blocked_bg": 1054058751,
+        "mention_highlight": 1490266367,
+        "active_channel": -892098305,
+        "background": 835954943,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2111023359,
+        "brand_new_260": -2905857,
+        "brand_new_360": -2905857,
+        "brand_new_500": -2905857,
+        "brand_new_560": -2905857,
+        "link": -2905857,
+        "link_500": -2905857,
+        "primary_dark_100": -2905857,
+        "primary_dark_330": -891107075,
+        "primary_dark_300": -1914627,
+        "primary_dark_400": -1,
+        "primary_dark_600": 13871359,
+        "primary_dark_630": 13871359,
+        "primary_dark_660": 1272162559,
+        "primary_dark_700": 5982063,
+        "primary_dark_200": -1,
+        "primary_dark_800": 416524543,
+        "black_alpha_10": 0,
+        "primary_300": -2905857,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1747736321,
+        "white_500": -858543873,
+        "abc_tint_switch_track": 869509375,
+        "transparent": 0,
+        "status_grey_200": -892098305,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 1691592959
+    },
+    "drawable_tints": {},
+    "icons": {}
+}

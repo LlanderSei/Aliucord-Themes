@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Suoming - Seriousness"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/i.ibb.co\/1fC08Yyp\/152631422-p0.jpg",
+        "overlay_alpha": 0
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -436243597,
+        "blocked_bg": 1056928627,
+        "mention_highlight": 1493136243,
+        "active_channel": -855673997,
+        "background": 838824819,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2130670451,
+        "brand_new_260": -19019,
+        "brand_new_360": -35981,
+        "brand_new_500": -35981,
+        "brand_new_560": -35981,
+        "link": -19019,
+        "link_500": -35981,
+        "primary_dark_100": -35981,
+        "primary_dark_330": -855657035,
+        "primary_dark_300": -469798029,
+        "primary_dark_400": -1,
+        "primary_dark_600": 16741235,
+        "primary_dark_630": 16741235,
+        "primary_dark_660": 1258255219,
+        "primary_dark_700": 9518911,
+        "primary_dark_200": -1,
+        "primary_dark_800": 419394419,
+        "black_alpha_10": 0,
+        "primary_300": -35981,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1728089229,
+        "white_500": -872451213,
+        "abc_tint_switch_track": 838824819,
+        "transparent": 0,
+        "status_grey_200": -889228429,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 2113893235
+    },
+    "drawable_tints": {},
+    "icons": {}
+}

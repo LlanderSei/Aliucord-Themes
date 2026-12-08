@@ -1,0 +1,55 @@
+{
+    "manifest": {
+        "author": "_fromstarsabove, nekochaostar",
+        "version": "1.0.0",
+        "name": "Phoebe - Sea of Innocence"
+    },
+    "background": {
+        "blur_radius": 0,
+        "url": "https:\/\/i.ibb.co\/Y4Q0RTFn\/129686634-p0.png",
+        "overlay_alpha": 65
+    },
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -469893208,
+        "blocked_bg": 1056833448,
+        "mention_highlight": 1493041064,
+        "active_channel": -872546392,
+        "background": 855506856,
+        "statusbar": 1579292
+    },
+    "colors": {
+        "brand_500_alpha_20": 2130575272,
+        "brand_new_260": -131160,
+        "brand_new_360": -131160,
+        "brand_new_500": -131160,
+        "brand_new_560": -131160,
+        "link": -131160,
+        "link_500": -131160,
+        "primary_dark_100": -131160,
+        "primary_dark_330": -872546392,
+        "primary_dark_300": -453115992,
+        "primary_dark_400": -1,
+        "primary_dark_600": 16646056,
+        "primary_dark_630": 16646056,
+        "primary_dark_660": 1274937256,
+        "primary_dark_700": 7434825,
+        "primary_dark_200": -1,
+        "primary_dark_800": 419299240,
+        "black_alpha_10": 0,
+        "primary_300": -131160,
+        "primary_630": 385875968,
+        "primary_700": 0,
+        "primary_700_alpha_60": -1744961624,
+        "white_500": -889323608,
+        "abc_tint_switch_track": 855506856,
+        "transparent": 0,
+        "status_grey_200": -889323608,
+        "dim_foreground_material_light": 2130706432,
+        "white_800": 2113929216,
+        "uikit_settings_item_text_color_light": 2130575272
+    },
+    "drawable_tints": {},
+    "icons": {}
+}
